@@ -1,6 +1,6 @@
 
 
-## 🗓️ **Project Log – June 23, 2025**
+## 🗓️ **Project Log – Day 1- June 23, 2025**
 
 ### 🎯 **Main Objective**
 
